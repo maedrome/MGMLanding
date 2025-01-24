@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="lofi" class="scroll-smooth font-['Onest']">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
+    <style type="text/tailwindcss">
+      @layer utilities {
+        .responsive-width{
+          @apply w-[calc(min(1440px,100vw)-24px*2)] sm:w-[calc(min(1440px,100vw)-calc(min(100vw,1440px)/24)*2)] md:w-[calc(min(1440px,100vw)-calc(calc(min(100vw,1440px)/48)*2)*2)] min-[1920px]:w-[calc(min(1680px,100vw)-calc(calc(min(100vw,1680px)/48)*2)*2)]
+        }
+        .responsive-card-width{
+          @apply w-[min(calc(calc(min(100vw,1440px)/48)*18),540px)]  2xl:w-[min(calc(calc(min(100vw,1680px)/48)*18),540px)]
+        }
+        .responsive-image-width{
+          @apply w-full md:w-[min(780px,calc(calc(min(100vw,1440px)/48)*26))] min-[1920px]:w-[min(780px,calc(calc(min(100vw,1680px)/48)*26))]
+        }
+        .responsive-text-width{
+          @apply w-full md:w-[calc(calc(min(100vw,1440px)/48)*15)] min-[1920px]:w-[calc(calc(min(100vw,1680px)/48)*14)]
+        }
+      }
+    </style>
+    <title>MGM Solutions</title>
+  </head>
+  <body class="relative">
+    <header class="hidden md:block sticky bg-base-100 top-0 z-50 h-20 md:border-b border-gray-200 border-solid">
+      <div class="navbar bg-inherit px-0 responsive-width mx-auto h-full">
+        <div class="navbar-start md:w-1/4">
+          <a href="#home">
+            <button class="btn bg-inherit border-none shadow-none hover:bg-inherit text-2xl px-0">
+              <img class="w-8" src="assets\security-camera-5848.svg" alt="">MM<span class="hidden lg:inline-block">Solutions</span>
+            </button>
+          </a>
+        </div>
+        <div class="navbar-center">
+        </div>
+        <div class="navbar-end md:w-3/4">
+          <ul class="hidden md:flex menu font-semibold flex-row flex-nowrap">
+            <li class="flex-1">
+              <a class="whitespace-nowrap font-normal active:!bg-inherit active:!text-inherit text-lg relative flex justify-center bg-inherit hover:bg-inherit after:absolute after:bg-black after:w-4/5 after:border-b after:border-black after:bottom-1 after:transition-all after:opacity-0 after:translate-y-1 hover:after:translate-y-0 hover:after:opacity-100" href="#seguridad-electronica">
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                    shape-rendering="geometricPrecision" 
+                    text-rendering="geometricPrecision" 
+                    image-rendering="optimizeQuality" fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    viewBox="0 0 512 487.757"
+                    class="w-6 h-6"
+                    stroke="currentColor">
+                    <path fill="currentColor" d="M237.677.127L11.494 33.889C5.199 34.824 0 41.34 0 47.811v398.691c0 6.437 5.131 8.928 11.494 9.806l226.183 31.384c6.357.878 11.493-7.394 11.493-13.922V9.933c0-6.528-5.267-10.729-11.493-9.806zm216.515 145.326c-8.147-9.561 6.322-21.841 14.424-12.326l.017.017c14.383 16.773 25.273 34.674 32.547 53.191 7.331 18.659 10.98 37.952 10.815 57.392-.171 19.162-4.059 38.397-11.778 57.21-7.463 18.158-18.512 35.917-33.272 52.855a3.357 3.357 0 01-.479.536c-8.494 8.865-22.109-3.569-14.013-12.793 13.386-15.308 23.363-31.288 30.084-47.541 6.887-16.648 10.331-33.585 10.479-50.415.148-17.035-3.113-34.029-9.629-50.563-6.499-16.476-16.271-32.49-29.195-47.563zm-84.399 62.226c-7.736-9.56 6.368-21.47 14.481-12.257.165.166.314.354.445.536 5.98 7.406 10.553 15.148 13.642 23.09 3.147 8.055 4.761 16.327 4.778 24.679.017 8.238-1.499 16.459-4.629 24.566-3.039 7.868-7.611 15.627-13.717 23.106-7.885 9.738-22.633-2.217-14.737-11.977 4.754-5.815 8.272-11.756 10.61-17.696 2.365-6.021 3.517-12.035 3.494-17.999-.017-6.014-1.237-12.069-3.626-18.089-2.406-6.129-6.02-12.143-10.741-17.959zm40.444-30.101a3.573 3.573 0 01-.411-.484c-7.725-9.47 6.317-21.442 14.464-12.258 11.162 12.611 19.606 25.644 25.193 38.898 5.592 13.295 8.352 26.83 8.113 40.455-.223 13.46-3.336 26.898-9.442 40.158-5.946 12.902-14.737 25.661-26.475 38.118l-.223.239c-8.677 8.677-22.074-4.253-13.608-13.238 10.182-10.792 17.753-21.715 22.861-32.621 5.148-11.015 7.759-22.029 7.947-32.952.183-11.094-2.132-22.217-6.835-33.255-4.795-11.162-12.012-22.234-21.584-33.06zm-115.681 16.813h8.529V50.428h-29.531V26.289h30.107c6.482 0 12.383 2.657 16.647 6.921 4.259 4.259 6.916 10.16 6.916 16.642v144.539h8.534c5.809 0 10.57 4.76 10.57 10.569v77.147c0 5.809-4.749 10.57-10.57 10.57h-8.534v144.538c0 6.442-2.657 12.332-6.916 16.602-4.258 4.304-10.159 6.961-16.647 6.961h-30.107V436.64h29.531V292.677h-8.529c-5.814 0-10.569-4.755-10.569-10.57V204.96c0-5.815 4.766-10.569 10.569-10.569zm20.599 62.306c6.009 0 10.883 4.875 10.883 10.883 0 6.01-4.874 10.884-10.883 10.884-6.015 0-10.884-4.874-10.884-10.884 0-6.008 4.869-10.883 10.884-10.883zm-95.516-42.746l-23.734-5.405v70.665l23.734-6.836v-58.424z"/>
+                </svg>
+                Seguridad
+              </a>
+            </li>
+            <li class="flex-1">
+              <a class="font-normal text-lg active:!bg-inherit active:!text-inherit text-lg relative flex justify-center bg-inherit hover:bg-inherit after:absolute after:bg-black after:w-4/5 after:border-b after:border-black after:bottom-1 after:transition-all after:opacity-0 after:translate-y-1 hover:after:translate-y-0 hover:after:opacity-100" href="#cctv">
+                <svg class="w-6 h-6" fill="currentColor" height="800px" width="800px" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 60.051 60.051" xml:space="preserve">
+                  <g>
+                    <path d="M56.963,32.026H55.14c-1.703,0-3.088,1.385-3.088,3.088v3.912h-10v-6.219c3.646-1.177,5.957-6.052,5.957-12.781
+                      c0-7.235-2.669-12.333-6.8-12.988c-0.052-0.008-0.104-0.012-0.157-0.012h-40c-0.481,0-0.893,0.343-0.982,0.816l-0.001,0
+                      c-0.02,0.107-0.472,2.648,1.243,4.714c1.138,1.371,2.92,2.169,5.292,2.395c-0.357,1.59-0.552,3.31-0.552,5.075
+                      c0,7.29,3.075,13,7,13h21v12.967c0,1.672,1.36,3.033,3.033,3.033h1.935c1.308,0,2.415-0.837,2.84-2h10.193v2.912
+                      c0,1.703,1.385,3.088,3.088,3.088h1.823c1.703,0,3.088-1.385,3.088-3.088V35.114C60.051,33.411,58.666,32.026,56.963,32.026z
+                      M40.967,9.026c2.397,0.436,4.788,3.683,5.018,10h-20.52l-3.707-3.707c-0.188-0.188-0.442-0.293-0.707-0.293h-2h-0.349h-3.985
+                      h-1.07c-0.009-0.014-0.02-0.028-0.029-0.042c-0.102-0.164-0.216-0.329-0.34-0.495c-0.067-0.09-0.142-0.18-0.215-0.27
+                      c-0.033-0.041-0.064-0.082-0.098-0.123c-0.04-0.047-0.081-0.094-0.123-0.141c-0.044-0.05-0.08-0.099-0.125-0.149
+                      c-0.017-0.019-0.039-0.032-0.058-0.05c-0.112-0.121-0.229-0.242-0.352-0.364c-0.079-0.078-0.159-0.155-0.241-0.232
+                      c-0.199-0.186-0.409-0.373-0.633-0.56c-0.18-0.151-0.368-0.298-0.558-0.445c-0.087-0.067-0.173-0.134-0.263-0.201
+                      C9.099,10.823,7.347,9.82,5.766,9.026H40.967z M14.051,18.692c0,2.09-0.6,3.471-1,4.073c-0.4-0.603-1-1.983-1-4.073
+                      c0-0.806,0.087-1.489,0.21-2.053c0.004,0.006,0.012,0.008,0.017,0.013c0.084,0.103,0.186,0.184,0.302,0.246
+                      c0.025,0.013,0.049,0.023,0.076,0.034c0.124,0.054,0.255,0.092,0.396,0.092h0.862C14.005,17.558,14.051,18.116,14.051,18.692z
+                      M2.864,11.296c-0.482-0.574-0.696-1.218-0.791-1.773c1.508,0.648,3.509,1.606,5.354,2.716c-0.098,0.246-0.188,0.501-0.276,0.759
+                      C5.147,12.87,3.708,12.299,2.864,11.296z M8.051,20.026c0-2.422,0.382-4.745,1.086-6.671c0.02,0.014,0.04,0.028,0.06,0.042
+                      c0.617,0.445,1.133,0.879,1.576,1.303c-0.351,0.861-0.723,2.197-0.723,3.992c0,3.374,1.402,6.333,3,6.333s3-2.959,3-6.333
+                      c0-0.571-0.048-1.125-0.124-1.667h1.92c0.135,0.988,0.204,1.994,0.204,3c0,6.195-2.688,11-5,11
+                      C10.687,31.026,8.051,26.508,8.051,20.026z M16.724,31.026c0.028-0.033,0.053-0.075,0.081-0.109
+                      c0.191-0.231,0.376-0.479,0.554-0.742c0.03-0.044,0.061-0.082,0.091-0.127c0.205-0.313,0.399-0.65,0.585-1.003
+                      c0.05-0.094,0.095-0.195,0.143-0.292c0.134-0.271,0.262-0.55,0.384-0.84c0.052-0.124,0.103-0.249,0.153-0.376
+                      c0.119-0.304,0.229-0.618,0.334-0.94c0.034-0.106,0.072-0.208,0.104-0.315c0.131-0.43,0.249-0.872,0.354-1.328
+                      c0.021-0.091,0.036-0.185,0.056-0.276c0.079-0.371,0.15-0.749,0.211-1.135c0.024-0.155,0.045-0.311,0.067-0.467
+                      c0.047-0.349,0.086-0.703,0.117-1.061c0.013-0.152,0.029-0.303,0.039-0.457c0.034-0.504,0.056-1.014,0.056-1.532v-3h0.586
+                      l3.707,3.707c0.188,0.188,0.442,0.293,0.707,0.293h20.934c-0.23,6.317-2.621,9.564-5.018,10h-6.916H16.724z M39.019,47.026h-1.935
+                      c-0.569,0-1.033-0.463-1.033-1.033V33.026h4v6v6.967C40.051,46.562,39.588,47.026,39.019,47.026z M42.051,45.026v-4h10v4H42.051z
+                      M58.051,49.937c0,0.6-0.488,1.088-1.088,1.088H55.14c-0.6,0-1.088-0.488-1.088-1.088v-2.912v-8v-3.912
+                      c0-0.6,0.488-1.088,1.088-1.088h1.823c0.6,0,1.088,0.488,1.088,1.088V49.937z"/>
+                    <circle cx="32.051" cy="27.026" r="1"/>
+                    <circle cx="28.051" cy="27.026" r="1"/>
+                    <circle cx="24.051" cy="27.026" r="1"/>
+                  </g>
+                </svg>
+                CCTV
+              </a>
+            </li>
+            <li class="flex-1">
+              <a class="font-normal text-lg active:!bg-inherit active:!text-inherit text-lg relative flex justify-center bg-inherit hover:bg-inherit after:absolute after:bg-black after:w-4/5 after:border-b after:border-black after:bottom-1 after:transition-all after:opacity-0 after:translate-y-1 hover:after:translate-y-0 hover:after:opacity-100" href="#climatizacion">
+                <svg 
+                    fill="currentColor" 
+                    class="w-6 h-6" 
+                    viewBox="0 0 64 64" 
+                    style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;" 
+                    version="1.1" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:serif="http://www.serif.com/" xmlns:xlink="http://www.w3.org/1999/xlink">
+                    <g id="Expanded">
+                      <path d="M44.343,41.6c-0,-0 -0.528,1.296 -1.027,2.519c-0.687,1.687 0.122,3.613 1.809,4.302l0.002,0.001c0.375,0.153 0.666,0.462 0.797,0.845c0.132,0.384 0.091,0.806 -0.112,1.157c-0.722,1.25 -1.457,2.523 -1.457,2.523c-0.276,0.478 -0.112,1.09 0.366,1.366c0.478,0.276 1.09,0.112 1.366,-0.366c-0,0 0.735,-1.273 1.457,-2.523c0.492,-0.852 0.591,-1.874 0.273,-2.804c-0.319,-0.93 -1.023,-1.678 -1.934,-2.049l-0.001,-0.001c-0.665,-0.272 -0.985,-1.031 -0.713,-1.697c-0,0 1.026,-2.518 1.026,-2.518c0.208,-0.512 -0.038,-1.096 -0.549,-1.304c-0.511,-0.208 -1.095,0.038 -1.303,0.549Zm-25.857,-0c-0,-0 -0.528,1.296 -1.026,2.519c-0.688,1.687 0.122,3.613 1.809,4.302l0.001,0.001c0.376,0.153 0.667,0.462 0.798,0.845c0.131,0.384 0.09,0.806 -0.113,1.157c-0.721,1.25 -1.457,2.523 -1.457,2.523c-0.276,0.478 -0.112,1.09 0.366,1.366c0.478,0.276 1.09,0.112 1.366,-0.366c0,0 0.736,-1.273 1.457,-2.523c0.492,-0.852 0.591,-1.874 0.273,-2.804c-0.318,-0.93 -1.023,-1.678 -1.933,-2.049l-0.002,-0.001c-0.665,-0.272 -0.984,-1.031 -0.713,-1.697c-0,0 1.026,-2.518 1.026,-2.518c0.208,-0.512 -0.038,-1.096 -0.549,-1.304c-0.511,-0.208 -1.095,0.038 -1.303,0.549Zm12.928,-0c0,-0 -0.528,1.296 -1.026,2.519c-0.688,1.687 0.122,3.613 1.809,4.302l0.002,0.001c0.375,0.153 0.666,0.462 0.797,0.845c0.131,0.384 0.09,0.806 -0.112,1.157c-0.722,1.25 -1.457,2.523 -1.457,2.523c-0.276,0.478 -0.112,1.09 0.366,1.366c0.478,0.276 1.09,0.112 1.366,-0.366c-0,0 0.735,-1.273 1.457,-2.523c0.491,-0.852 0.591,-1.874 0.272,-2.804c-0.318,-0.93 -1.023,-1.678 -1.933,-2.049l-0.001,-0.001c-0.666,-0.272 -0.985,-1.031 -0.714,-1.697c0,0 1.026,-2.518 1.026,-2.518c0.209,-0.512 -0.037,-1.096 -0.548,-1.304c-0.512,-0.208 -1.096,0.038 -1.304,0.549Zm-28.414,-27.047l-0,14.5c0,0.168 0.042,0.327 0.115,0.466l2.126,6.737c0.526,1.665 2.07,2.797 3.815,2.797l45.888,-0c1.745,-0 3.289,-1.132 3.815,-2.797l2.126,-6.737c0.073,-0.139 0.115,-0.298 0.115,-0.466l-0,-14.5c-0,-1.657 -1.343,-3 -3,-3l-52,-0c-1.657,-0 -3,1.343 -3,3Zm55.619,15.5l-53.238,-0l1.768,5.601c0.262,0.833 1.034,1.399 1.907,1.399l7.256,-0l1.284,-3.358c0.149,-0.387 0.52,-0.642 0.934,-0.642l26.94,-0c0.414,-0 0.785,0.255 0.934,0.642l1.284,3.358l7.256,-0c0.873,-0 1.645,-0.566 1.907,-1.399l1.768,-5.601Zm-40.166,7l0.766,-2c-0,-0 25.562,-0 25.562,-0l0.766,2l-27.094,-0Zm17.645,-9.053l22.902,-0l-0,-6.447l-11,-0l-0,2.5c-0,0.552 -0.448,1 -1,1l-7.789,-0c-0.769,1.227 -1.842,2.245 -3.113,2.947Zm-20.098,-6.447l-11,-0l-0,6.447l22.902,-0c-1.271,-0.702 -2.344,-1.72 -3.113,-2.947l-7.789,-0c-0.552,-0 -1,-0.448 -1,-1l-0,-2.5Zm16,-7.5c3.587,-0 6.5,2.912 6.5,6.5c0,3.587 -2.913,6.5 -6.5,6.5c-3.587,-0 -6.5,-2.913 -6.5,-6.5c0,-3.588 2.913,-6.5 6.5,-6.5Zm1.538,9.018c0.115,-0.128 0.09,-0.329 -0.052,-0.424c-0.428,-0.288 -0.94,-0.475 -1.49,-0.475c-0.549,0 -1.059,0.187 -1.487,0.473c-0.143,0.095 -0.168,0.296 -0.053,0.424l1.333,1.486c0.111,0.123 0.303,0.123 0.414,0l1.335,-1.484Zm-15.538,-5.018l-0,2.499l-0,2.501l5.874,-0c-0.243,-0.791 -0.374,-1.631 -0.374,-2.5c0,-0.87 0.131,-1.71 0.374,-2.5l-5.874,-0Zm22.126,-0c0.243,0.79 0.374,1.63 0.374,2.5c0,0.869 -0.131,1.709 -0.374,2.5l5.874,-0l0,-2.5l0,-2.5l-5.874,-0Zm-8.129,2.883c0.898,0 1.727,0.298 2.395,0.798c0.118,0.087 0.28,0.078 0.378,-0.031l0.477,-0.531c0.108,-0.12 0.096,-0.31 -0.03,-0.408c-0.892,-0.692 -2.007,-1.133 -3.22,-1.133c-1.212,-0 -2.326,0.44 -3.216,1.13c-0.127,0.098 -0.138,0.288 -0.031,0.407l0.476,0.532c0.098,0.109 0.261,0.119 0.378,0.031c0.668,-0.498 1.495,-0.795 2.393,-0.795Zm-0,-2.577c1.56,0 2.991,0.546 4.119,1.451c0.116,0.093 0.281,0.083 0.381,-0.028l0.43,-0.477c0.106,-0.119 0.096,-0.306 -0.028,-0.407c-1.339,-1.095 -3.042,-1.845 -4.902,-1.845c-1.858,-0 -3.559,0.747 -4.896,1.839c-0.124,0.101 -0.135,0.288 -0.028,0.407l0.429,0.478c0.099,0.111 0.265,0.121 0.381,0.028c1.127,-0.902 2.555,-1.446 4.114,-1.446Zm27.003,1.194l-0,-5c-0,-0.553 -0.448,-1 -1,-1l-21.179,-0c0.957,0.66 1.772,1.512 2.39,2.5l7.789,-0c0.552,-0 1,0.447 1,1l-0,2.5l11,-0Zm-31.821,-6l-21.179,-0c-0.552,-0 -1,0.447 -1,1l-0,5l11,-0l-0,-2.5c-0,-0.553 0.448,-1 1,-1l7.789,-0c0.618,-0.988 1.433,-1.84 2.39,-2.5Z" id="Wifi"/>
+                    </g>
+                </svg>
+                Climatización
+              </a>
+            </li>
+          </ul>
+          <a class="hidden md:flex shrink-0" href="#contacto">
+            <button class="btn group rounded-lg hover:rounded transition-all relative px-6 hover:bg-black bg-black text-primary-content text-lg flex-nowrap min-w-28">
+              <svg class="w-5 absolute left-2.5 opacity-0 group-hover:opacity-100 -translate-x-2 group-hover:translate-x-0.5 transition-all" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="#ffffff" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+              </svg>
+              <span class="group-hover:translate-x-2.5 transition-all">Contáctanos</span>
+              
+            </button>
+          </a>
+          <!-- <div class="dropdown md:hidden">
+            <button class="btn dark:rounded-full" id="menuButton" onclick="toggleDropdown()">
+              <div class="flex gap-4">
+                <svg class="fill-current w-5 h-6 self-center" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
+              </div>
+            </button>
+            <ul id="dropdownMenu" tabindex="0" onblur="closeDropdown(event)" class="menu bg-base-200 w-56 rounded-box z-[1] p-2 shadow absolute right-0 mt-2 invisible">
+                  <li>
+                    <a class="whitespace-nowrap" href="#seguridad-electronica">
+                      <svg xmlns="http://www.w3.org/2000/svg" 
+                          shape-rendering="geometricPrecision" 
+                          text-rendering="geometricPrecision" 
+                          image-rendering="optimizeQuality" fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          viewBox="0 0 512 487.757"
+                          class="w-5 h-5"
+                          stroke="currentColor">
+                          <path fill="currentColor" d="M237.677.127L11.494 33.889C5.199 34.824 0 41.34 0 47.811v398.691c0 6.437 5.131 8.928 11.494 9.806l226.183 31.384c6.357.878 11.493-7.394 11.493-13.922V9.933c0-6.528-5.267-10.729-11.493-9.806zm216.515 145.326c-8.147-9.561 6.322-21.841 14.424-12.326l.017.017c14.383 16.773 25.273 34.674 32.547 53.191 7.331 18.659 10.98 37.952 10.815 57.392-.171 19.162-4.059 38.397-11.778 57.21-7.463 18.158-18.512 35.917-33.272 52.855a3.357 3.357 0 01-.479.536c-8.494 8.865-22.109-3.569-14.013-12.793 13.386-15.308 23.363-31.288 30.084-47.541 6.887-16.648 10.331-33.585 10.479-50.415.148-17.035-3.113-34.029-9.629-50.563-6.499-16.476-16.271-32.49-29.195-47.563zm-84.399 62.226c-7.736-9.56 6.368-21.47 14.481-12.257.165.166.314.354.445.536 5.98 7.406 10.553 15.148 13.642 23.09 3.147 8.055 4.761 16.327 4.778 24.679.017 8.238-1.499 16.459-4.629 24.566-3.039 7.868-7.611 15.627-13.717 23.106-7.885 9.738-22.633-2.217-14.737-11.977 4.754-5.815 8.272-11.756 10.61-17.696 2.365-6.021 3.517-12.035 3.494-17.999-.017-6.014-1.237-12.069-3.626-18.089-2.406-6.129-6.02-12.143-10.741-17.959zm40.444-30.101a3.573 3.573 0 01-.411-.484c-7.725-9.47 6.317-21.442 14.464-12.258 11.162 12.611 19.606 25.644 25.193 38.898 5.592 13.295 8.352 26.83 8.113 40.455-.223 13.46-3.336 26.898-9.442 40.158-5.946 12.902-14.737 25.661-26.475 38.118l-.223.239c-8.677 8.677-22.074-4.253-13.608-13.238 10.182-10.792 17.753-21.715 22.861-32.621 5.148-11.015 7.759-22.029 7.947-32.952.183-11.094-2.132-22.217-6.835-33.255-4.795-11.162-12.012-22.234-21.584-33.06zm-115.681 16.813h8.529V50.428h-29.531V26.289h30.107c6.482 0 12.383 2.657 16.647 6.921 4.259 4.259 6.916 10.16 6.916 16.642v144.539h8.534c5.809 0 10.57 4.76 10.57 10.569v77.147c0 5.809-4.749 10.57-10.57 10.57h-8.534v144.538c0 6.442-2.657 12.332-6.916 16.602-4.258 4.304-10.159 6.961-16.647 6.961h-30.107V436.64h29.531V292.677h-8.529c-5.814 0-10.569-4.755-10.569-10.57V204.96c0-5.815 4.766-10.569 10.569-10.569zm20.599 62.306c6.009 0 10.883 4.875 10.883 10.883 0 6.01-4.874 10.884-10.883 10.884-6.015 0-10.884-4.874-10.884-10.884 0-6.008 4.869-10.883 10.884-10.883zm-95.516-42.746l-23.734-5.405v70.665l23.734-6.836v-58.424z"/>
+                      </svg>
+                      Seguridad Electrónica
+                    </a>
+                  </li>
+                    <li>
+                      <a href="#cctv">
+                        <img class="w-5" src="assets\cctv-logo-svgrepo-com.svg" alt="">
+                        CCTV
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#climatizacion">
+                        <svg 
+                            fill="currentColor" 
+                            class="w-5 h-5" 
+                            viewBox="0 0 64 64" 
+                            style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;" 
+                            version="1.1" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:serif="http://www.serif.com/" xmlns:xlink="http://www.w3.org/1999/xlink">
+                            <g id="Expanded">
+                              <path d="M44.343,41.6c-0,-0 -0.528,1.296 -1.027,2.519c-0.687,1.687 0.122,3.613 1.809,4.302l0.002,0.001c0.375,0.153 0.666,0.462 0.797,0.845c0.132,0.384 0.091,0.806 -0.112,1.157c-0.722,1.25 -1.457,2.523 -1.457,2.523c-0.276,0.478 -0.112,1.09 0.366,1.366c0.478,0.276 1.09,0.112 1.366,-0.366c-0,0 0.735,-1.273 1.457,-2.523c0.492,-0.852 0.591,-1.874 0.273,-2.804c-0.319,-0.93 -1.023,-1.678 -1.934,-2.049l-0.001,-0.001c-0.665,-0.272 -0.985,-1.031 -0.713,-1.697c-0,0 1.026,-2.518 1.026,-2.518c0.208,-0.512 -0.038,-1.096 -0.549,-1.304c-0.511,-0.208 -1.095,0.038 -1.303,0.549Zm-25.857,-0c-0,-0 -0.528,1.296 -1.026,2.519c-0.688,1.687 0.122,3.613 1.809,4.302l0.001,0.001c0.376,0.153 0.667,0.462 0.798,0.845c0.131,0.384 0.09,0.806 -0.113,1.157c-0.721,1.25 -1.457,2.523 -1.457,2.523c-0.276,0.478 -0.112,1.09 0.366,1.366c0.478,0.276 1.09,0.112 1.366,-0.366c0,0 0.736,-1.273 1.457,-2.523c0.492,-0.852 0.591,-1.874 0.273,-2.804c-0.318,-0.93 -1.023,-1.678 -1.933,-2.049l-0.002,-0.001c-0.665,-0.272 -0.984,-1.031 -0.713,-1.697c-0,0 1.026,-2.518 1.026,-2.518c0.208,-0.512 -0.038,-1.096 -0.549,-1.304c-0.511,-0.208 -1.095,0.038 -1.303,0.549Zm12.928,-0c0,-0 -0.528,1.296 -1.026,2.519c-0.688,1.687 0.122,3.613 1.809,4.302l0.002,0.001c0.375,0.153 0.666,0.462 0.797,0.845c0.131,0.384 0.09,0.806 -0.112,1.157c-0.722,1.25 -1.457,2.523 -1.457,2.523c-0.276,0.478 -0.112,1.09 0.366,1.366c0.478,0.276 1.09,0.112 1.366,-0.366c-0,0 0.735,-1.273 1.457,-2.523c0.491,-0.852 0.591,-1.874 0.272,-2.804c-0.318,-0.93 -1.023,-1.678 -1.933,-2.049l-0.001,-0.001c-0.666,-0.272 -0.985,-1.031 -0.714,-1.697c0,0 1.026,-2.518 1.026,-2.518c0.209,-0.512 -0.037,-1.096 -0.548,-1.304c-0.512,-0.208 -1.096,0.038 -1.304,0.549Zm-28.414,-27.047l-0,14.5c0,0.168 0.042,0.327 0.115,0.466l2.126,6.737c0.526,1.665 2.07,2.797 3.815,2.797l45.888,-0c1.745,-0 3.289,-1.132 3.815,-2.797l2.126,-6.737c0.073,-0.139 0.115,-0.298 0.115,-0.466l-0,-14.5c-0,-1.657 -1.343,-3 -3,-3l-52,-0c-1.657,-0 -3,1.343 -3,3Zm55.619,15.5l-53.238,-0l1.768,5.601c0.262,0.833 1.034,1.399 1.907,1.399l7.256,-0l1.284,-3.358c0.149,-0.387 0.52,-0.642 0.934,-0.642l26.94,-0c0.414,-0 0.785,0.255 0.934,0.642l1.284,3.358l7.256,-0c0.873,-0 1.645,-0.566 1.907,-1.399l1.768,-5.601Zm-40.166,7l0.766,-2c-0,-0 25.562,-0 25.562,-0l0.766,2l-27.094,-0Zm17.645,-9.053l22.902,-0l-0,-6.447l-11,-0l-0,2.5c-0,0.552 -0.448,1 -1,1l-7.789,-0c-0.769,1.227 -1.842,2.245 -3.113,2.947Zm-20.098,-6.447l-11,-0l-0,6.447l22.902,-0c-1.271,-0.702 -2.344,-1.72 -3.113,-2.947l-7.789,-0c-0.552,-0 -1,-0.448 -1,-1l-0,-2.5Zm16,-7.5c3.587,-0 6.5,2.912 6.5,6.5c0,3.587 -2.913,6.5 -6.5,6.5c-3.587,-0 -6.5,-2.913 -6.5,-6.5c0,-3.588 2.913,-6.5 6.5,-6.5Zm1.538,9.018c0.115,-0.128 0.09,-0.329 -0.052,-0.424c-0.428,-0.288 -0.94,-0.475 -1.49,-0.475c-0.549,0 -1.059,0.187 -1.487,0.473c-0.143,0.095 -0.168,0.296 -0.053,0.424l1.333,1.486c0.111,0.123 0.303,0.123 0.414,0l1.335,-1.484Zm-15.538,-5.018l-0,2.499l-0,2.501l5.874,-0c-0.243,-0.791 -0.374,-1.631 -0.374,-2.5c0,-0.87 0.131,-1.71 0.374,-2.5l-5.874,-0Zm22.126,-0c0.243,0.79 0.374,1.63 0.374,2.5c0,0.869 -0.131,1.709 -0.374,2.5l5.874,-0l0,-2.5l0,-2.5l-5.874,-0Zm-8.129,2.883c0.898,0 1.727,0.298 2.395,0.798c0.118,0.087 0.28,0.078 0.378,-0.031l0.477,-0.531c0.108,-0.12 0.096,-0.31 -0.03,-0.408c-0.892,-0.692 -2.007,-1.133 -3.22,-1.133c-1.212,-0 -2.326,0.44 -3.216,1.13c-0.127,0.098 -0.138,0.288 -0.031,0.407l0.476,0.532c0.098,0.109 0.261,0.119 0.378,0.031c0.668,-0.498 1.495,-0.795 2.393,-0.795Zm-0,-2.577c1.56,0 2.991,0.546 4.119,1.451c0.116,0.093 0.281,0.083 0.381,-0.028l0.43,-0.477c0.106,-0.119 0.096,-0.306 -0.028,-0.407c-1.339,-1.095 -3.042,-1.845 -4.902,-1.845c-1.858,-0 -3.559,0.747 -4.896,1.839c-0.124,0.101 -0.135,0.288 -0.028,0.407l0.429,0.478c0.099,0.111 0.265,0.121 0.381,0.028c1.127,-0.902 2.555,-1.446 4.114,-1.446Zm27.003,1.194l-0,-5c-0,-0.553 -0.448,-1 -1,-1l-21.179,-0c0.957,0.66 1.772,1.512 2.39,2.5l7.789,-0c0.552,-0 1,0.447 1,1l-0,2.5l11,-0Zm-31.821,-6l-21.179,-0c-0.552,-0 -1,0.447 -1,1l-0,5l11,-0l-0,-2.5c-0,-0.553 0.448,-1 1,-1l7.789,-0c0.618,-0.988 1.433,-1.84 2.39,-2.5Z" id="Wifi"/>
+                            </g>
+                        </svg>
+                        Climatización
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#contacto">
+                        <i class="fa-solid fa-address-book w-5 text-center"></i>Contacto
+                      </a>
+                    </li>
+            </ul>  
+          </div> -->
+        </div>
+      </div>
+    </header>
+    <a href="https://api.whatsapp.com/send?phone=51000000000&text=Hola" class="whatsapp-button p-4 bg-[#20c4cb] rounded-full invisible opacity-0 fixed bottom-5 md:bottom-12 right-5 md:right-12 z-50 translate-y-6 transition-all duration-500 md:duration-150 hover:scale-110" target="_blank">
+      <svg fill="#ffffff" stroke="currentColor" height="32px" width="32px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+	 viewBox="0 0 308 308" xml:space="preserve">
+<g id="XMLID_468_">
+	<path id="XMLID_469_" d="M227.904,176.981c-0.6-0.288-23.054-11.345-27.044-12.781c-1.629-0.585-3.374-1.156-5.23-1.156
+		c-3.032,0-5.579,1.511-7.563,4.479c-2.243,3.334-9.033,11.271-11.131,13.642c-0.274,0.313-0.648,0.687-0.872,0.687
+		c-0.201,0-3.676-1.431-4.728-1.888c-24.087-10.463-42.37-35.624-44.877-39.867c-0.358-0.61-0.373-0.887-0.376-0.887
+		c0.088-0.323,0.898-1.135,1.316-1.554c1.223-1.21,2.548-2.805,3.83-4.348c0.607-0.731,1.215-1.463,1.812-2.153
+		c1.86-2.164,2.688-3.844,3.648-5.79l0.503-1.011c2.344-4.657,0.342-8.587-0.305-9.856c-0.531-1.062-10.012-23.944-11.02-26.348
+		c-2.424-5.801-5.627-8.502-10.078-8.502c-0.413,0,0,0-1.732,0.073c-2.109,0.089-13.594,1.601-18.672,4.802
+		c-5.385,3.395-14.495,14.217-14.495,33.249c0,17.129,10.87,33.302,15.537,39.453c0.116,0.155,0.329,0.47,0.638,0.922
+		c17.873,26.102,40.154,45.446,62.741,54.469c21.745,8.686,32.042,9.69,37.896,9.69c0.001,0,0.001,0,0.001,0
+		c2.46,0,4.429-0.193,6.166-0.364l1.102-0.105c7.512-0.666,24.02-9.22,27.775-19.655c2.958-8.219,3.738-17.199,1.77-20.458
+		C233.168,179.508,230.845,178.393,227.904,176.981z"/>
+	<path id="XMLID_470_" d="M156.734,0C73.318,0,5.454,67.354,5.454,150.143c0,26.777,7.166,52.988,20.741,75.928L0.212,302.716
+		c-0.484,1.429-0.124,3.009,0.933,4.085C1.908,307.58,2.943,308,4,308c0.405,0,0.813-0.061,1.211-0.188l79.92-25.396
+		c21.87,11.685,46.588,17.853,71.604,17.853C240.143,300.27,308,232.923,308,150.143C308,67.354,240.143,0,156.734,0z
+		 M156.734,268.994c-23.539,0-46.338-6.797-65.936-19.657c-0.659-0.433-1.424-0.655-2.194-0.655c-0.407,0-0.815,0.062-1.212,0.188
+		l-40.035,12.726l12.924-38.129c0.418-1.234,0.209-2.595-0.561-3.647c-14.924-20.392-22.813-44.485-22.813-69.677
+		c0-65.543,53.754-118.867,119.826-118.867c66.064,0,119.812,53.324,119.812,118.867
+		C276.546,215.678,222.799,268.994,156.734,268.994z"/>
+</g>
+</svg>
+      <!-- <img src="https://i.ibb.co/VgSspjY/whatsapp-button.png" alt="whatsapp button"> -->
+    </a>
+    <div class="md:hidden bg-inherit flex justify-center items-center gap-2 m-auto border-none shadow-none text-4xl px-0 pt-16 font-medium tracking-tight">
+      <img class="w-12" src="assets\security-camera-5848.svg" alt=""><span>MM Solutions</span>
+    </div>
+    <section id="home" class="relative scroll-mt-20">
+      <div class="hero min-h-[calc(100vh-80px)] responsive-width mx-auto">
+        <div class="hero-content w-full max-w-full pt-10 pb-20 md:py-20 sm:py-4 px-0 flex-col-reverse lg:flex-row gap-10 lg:gap-4">
+          <div class="w-full lg:w-1/2 xl:w-7/12">
+            <h1 class="text-[2.75rem] leading-[1.1] md:text-6xl xl:text-7xl font-normal tracking-tight text-balance">Tu Experto en Tecnología, Seguridad y Climatización</h1>
+            <p class="text-lg 2xl:text-xl text-pretty pt-5 lg:pt-7 font-[330]">
+              Equipos electrónicos de última generación, sistemas de seguridad avanzados y soluciones de climatización eficientes. Todo en un solo lugar para proteger tu hogar, negocio o comunidad.
+            </p>
+            <button class="btn btn-primary group rounded-lg md:hover:rounded transition-all relative px-6 hover:bg-black bg-black w-full md:w-auto text-lg flex-nowrap min-w-28 mt-8">
+              <svg class="w-5 invisible md:visible absolute left-2.5 opacity-0 group-hover:opacity-100 -translate-x-2 group-hover:translate-x-0.5 transition-all" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="#ffffff" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+              </svg>
+              <span class="md:group-hover:translate-x-2.5 transition-all">Comunícate con nosotros</span>
+            </button>
+          </div>
+          <div class="flex justify-center items-center lg:justify-end w-full lg:w-1/2 xl:w-5/12">
+            <figure class="w-11/12 sm:w-3/4 md:w-3/5 lg:w-4/5 xl:w-3/4">
+              <img class="w-full h-full border-gray-300 border border-solid object-cover saturate-[1.15] aspect-square"
+                src="assets\hero-image-jXWunEZ8x-transformed.jpeg"
+                alt="hero-image" />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="seguridad-electronica" class="bg-[#fff2df] scroll-mt-20 py-20 lg:py-32">
+      <div class="responsive-width mx-auto">
+        <div class="w-full md:w-3/5 mb-12 lg:mb-20">
+          <h3 class="text-4xl md:text-5xl lg:text-6xl font-normal w-full mb-4 mb:pb-6 tracking-tight">Seguridad Electrónica</h3>
+          <p class="text-xl lg:text-2xl text-pretty font-[340] tracking-normal">Implementamos sistemas confiables y modernos que aseguran protección continua, adaptados a tus necesidades.</p>
+        </div>
+      </div>
+      <swiper-container init="false" pagination-type="fraction" class="md:hidden w-full">
+        <div slot="container-start" class="flex responsive-width mx-auto justify-between items-center mb-8">
+          <div class="swiper-pagination w-auto static"></div>
+          <div class="flex gap-4 flex-nowrap">
+            <button class="btn btn-circle btn-outline swiper-prev-button w-9 h-9 min-h-9">
+                <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" />
+                </svg>
+            </button>
+            <button class="btn btn-circle btn-outline swiper-next-button w-9 h-9 min-h-9">
+              <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+              </svg>
+          </button>
+          </div>
+        </div>
+        <swiper-slide>
+          <div class="card bg-inherit responsive-width mx-auto rounded-none">
+            <figure>
+              <img
+                class="object-cover aspect-[3/2] saturate-150 w-full"
+                src="assets\communityalarm.avif"
+                alt="Alarmas" />
+            </figure>
+            <div class="card-body block py-7 px-0">
+              <p class="text-xl font-[330]"><span class="font-medium">Sistema de Alarmas.</span> Diseñados para detectar cualquier intrusión de manera rápida y efectiva.</p>
+              <ul class="flex flex-col w-full mt-4">
+                <li class="w-full flex-1">
+                  <button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-xl font-[330] justify-start pl-0">
+                    <svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 21v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21m0 0h4.5V3.545M12.75 21h7.5V10.75M2.25 21h1.5m18 0h-18M2.25 9l4.5-1.636M18.75 3l-1.5.545m0 6.205 3 1m1.5.5-1.5-.5M6.75 7.364V3h-3v18m3-13.636 10.5-3.819" />
+                    </svg>Alarmas residenciales
+                  </button>
+                </li>
+                <li class="w-full flex-1">
+                  <button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-xl font-[330] justify-start pl-0">
+                    <svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 21v-7.5a.75.75 0 0 1 .75-.75h3a.75.75 0 0 1 .75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349M3.75 21V9.349m0 0a3.001 3.001 0 0 0 3.75-.615A2.993 2.993 0 0 0 9.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 0 0 2.25 1.016c.896 0 1.7-.393 2.25-1.015a3.001 3.001 0 0 0 3.75.614m-16.5 0a3.004 3.004 0 0 1-.621-4.72l1.189-1.19A1.5 1.5 0 0 1 5.378 3h13.243a1.5 1.5 0 0 1 1.06.44l1.19 1.189a3 3 0 0 1-.621 4.72M6.75 18h3.75a.75.75 0 0 0 .75-.75V13.5a.75.75 0 0 0-.75-.75H6.75a.75.75 0 0 0-.75.75v3.75c0 .414.336.75.75.75Z" />
+                    </svg>Alarmas comerciales
+                  </button>
+                </li>
+                <li class="w-full flex-1">
+                  <button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-xl font-[330] justify-start pl-0">
+                    <svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z" />
+                    </svg>Alarmas comunitarias
+                  </button>
+                </li>
+              </ul>
+              <a class="card-actions cursor-pointer justify-start border-b border-black border-solid text-lg font-[330] mt-4">
+                Protege tu espacio con nuestras alarmas
+              </a>
+            </div>
+          </div>
+        </swiper-slide>
+        <swiper-slide>
+          <div class="card bg-inherit responsive-width mx-auto rounded-none">
+            <figure>
+              <img class="object-cover aspect-[3/2] saturate-150 w-full"
+                src="assets\ACCESS-HEADER-Biometrics.png"
+                alt="Control" />
+            </figure>
+            <div class="card-body block py-7 px-0">
+              <p class="text-xl font-[330]"><span class="font-medium">Control de Acceso.</span> Tecnología biométrica de huellas dactilares, reconocimiento facial y sistemas automatizados.</p>
+              <ul class="flex flex-col w-full mt-4">
+                <li class="w-full flex-1"><button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-xl font-[330] justify-start pl-0"><svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7.864 4.243A7.5 7.5 0 0 1 19.5 10.5c0 2.92-.556 5.709-1.568 8.268M5.742 6.364A7.465 7.465 0 0 0 4.5 10.5a7.464 7.464 0 0 1-1.15 3.993m1.989 3.559A11.209 11.209 0 0 0 8.25 10.5a3.75 3.75 0 1 1 7.5 0c0 .527-.021 1.049-.064 1.565M12 10.5a14.94 14.94 0 0 1-3.6 9.75m6.633-4.596a18.666 18.666 0 0 1-2.485 5.33" />
+                </svg>                  
+                Acceso biométrico</button></li>
+                <li class="w-full flex-1"><button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-xl font-[330] justify-start pl-0"><svg class="w-5" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M240 186h-10V56.28l11.26-2.41a6 6 0 1 0-2.52-11.74l-224 48a6 6 0 0 0 2.52 11.74L26 100v86H16a6 6 0 0 0 0 12h224a6 6 0 0 0 0-12M38 97.42l180-38.57V186h-28v-58a6 6 0 0 0-6-6H72a6 6 0 0 0-6 6v58H38ZM178 154H78v-20h100ZM78 166h100v20H78Z"/></svg>
+                Portones</button></li>
+                <li class="w-full flex-1"><button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-xl font-[330] justify-start pl-0"><svg class="w-5" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 512 512"><circle cx="256" cy="448" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><circle cx="256" cy="320" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><path fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32" d="M288 192a32 32 0 1 1-32-32a32 32 0 0 1 32 32Z"/><circle cx="256" cy="64" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><circle cx="384" cy="320" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><circle cx="384" cy="192" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><circle cx="384" cy="64" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><circle cx="128" cy="320" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><circle cx="128" cy="192" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><circle cx="128" cy="64" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/></svg>
+                Teclado numérico</button></li>
+              </ul>
+              <a class="card-actions cursor-pointer justify-start border-b border-black border-solid text-lg mt-4 font-[330]">
+                Automatiza y asegura el acceso a tu propiedad
+              </a>
+            </div>
+          </div>
+        </swiper-slide>
+        <swiper-slide>
+          <div class="card bg-inherit responsive-width mx-auto rounded-none">
+            <figure>
+              <img 
+                class="object-cover aspect-[3/2] saturate-150 w-full"
+                src="assets\electricfence.avif"
+                alt="Perímetro" />
+            </figure>
+            <div class="card-body block py-7 px-0">
+              <p class="text-xl font-[330]"><span class="font-medium">Perímetro.</span> Protege el exterior de tu propiedad con tecnología diseñada para detectar y disuadir cualquier amenaza.</p>
+              <ul class="flex flex-col w-full mt-4">
+                <li class="w-full flex-1"><button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-xl font-[330] justify-start pl-0"><svg class="w-5" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M9 9v2H7V9H5v2H3V9H1v12h2v-2h2v2h2v-2h2v2h2v-2h2v2h2v-2h2v2h2v-2h2v2h2V9h-2v2h-2V9h-2v2h-2V9h-2v2h-2V9zm-6 4h2v4H3zm4 0h2v4H7zm4 0h2v4h-2zm4 0h2v4h-2zm4 0h2v4h-2zM7 4h4V2l6 3h-4v2z"/></svg>
+                Cercos eléctricos</button></li>
+                <li class="w-full flex-1"><button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-xl font-[330] justify-start pl-0"><svg class="w-5" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M2 22v-6h2v4h4v2zM2 8V2h6v2H4v4zm9 10.9q-2.3-.35-3.925-1.975T5.1 13h2q.3 1.475 1.363 2.537T11 16.9zM5.1 11q.35-2.3 1.975-3.937T11 5.1v2q-1.475.3-2.537 1.363T7.1 11zm6.9 3q-.825 0-1.412-.587T10 12q0-.85.588-1.425T12 10q.85 0 1.425.575T14 12q0 .825-.575 1.413T12 14m1 4.9v-2q1.475-.3 2.538-1.362T16.9 13h2q-.325 2.3-1.962 3.925T13 18.9m3.9-7.9q-.3-1.475-1.362-2.537T13 7.1v-2q2.3.35 3.938 1.975T18.9 11zM16 22v-2h4v-4h2v6zm4-14V4h-4V2h6v6z"/></svg>
+                Sensores perimetrales</button></li>
+                <li class="w-full flex-1"><button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-xl font-[330] justify-start pl-0"><svg class="w-5" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1024 1024"><path fill="currentColor" d="M193 796c0 17.7 14.3 32 32 32h574c17.7 0 32-14.3 32-32V563c0-176.2-142.8-319-319-319S193 386.8 193 563zm72-233c0-136.4 110.6-247 247-247s247 110.6 247 247v193H404V585c0-5.5-4.5-10-10-10h-44c-5.5 0-10 4.5-10 10v171h-75zm-48.1-252.5l39.6-39.6c3.1-3.1 3.1-8.2 0-11.3l-67.9-67.9a8.03 8.03 0 0 0-11.3 0l-39.6 39.6a8.03 8.03 0 0 0 0 11.3l67.9 67.9c3.1 3.1 8.1 3.1 11.3 0m669.6-79.2l-39.6-39.6a8.03 8.03 0 0 0-11.3 0l-67.9 67.9a8.03 8.03 0 0 0 0 11.3l39.6 39.6c3.1 3.1 8.2 3.1 11.3 0l67.9-67.9c3.1-3.2 3.1-8.2 0-11.3M832 892H192c-17.7 0-32 14.3-32 32v24c0 4.4 3.6 8 8 8h688c4.4 0 8-3.6 8-8v-24c0-17.7-14.3-32-32-32M484 180h56c4.4 0 8-3.6 8-8V76c0-4.4-3.6-8-8-8h-56c-4.4 0-8 3.6-8 8v96c0 4.4 3.6 8 8 8"/></svg>
+                Sistemas de pánico</button></li>
+              </ul>
+              <a class="card-actions cursor-pointer justify-start border-b border-black border-solid text-lg mt-4 font-[330]">
+                Fortalece tu perímetro con nuestras soluciones
+              </a>
+            </div>
+          </div>
+        </swiper-slide>
+      </swiper-container>
+      <div class="hidden md:flex flex-wrap gap-24 responsive-width mx-auto">
+        <div class="card bg-inherit responsive-card-width rounded-none">
+          <figure>
+            <img
+              class="object-cover aspect-[3/2] saturate-150 w-full"
+              src="assets\communityalarm.avif"
+              alt="Alarmas" />
+          </figure>
+          <div class="card-body block mt-9 p-0">
+            <h2 class="card-title text-3xl lg:text-4xl lg:mb-4 font-normal">Sistema de Alarmas</h2>
+            <p class="text-lg lg:text-xl text-pretty font-[330]">Diseñados para detectar cualquier intrusión de manera rápida y efectiva.</p>
+            <ul class="flex flex-col w-full mt-4">
+              <li class="w-full flex-1">
+                <button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-lg lg:text-xl font-[350] justify-start pl-0">
+                  <svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 21v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21m0 0h4.5V3.545M12.75 21h7.5V10.75M2.25 21h1.5m18 0h-18M2.25 9l4.5-1.636M18.75 3l-1.5.545m0 6.205 3 1m1.5.5-1.5-.5M6.75 7.364V3h-3v18m3-13.636 10.5-3.819" />
+                  </svg>Alarmas residenciales
+                </button>
+              </li>
+              <li class="w-full flex-1">
+                <button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-lg lg:text-xl font-[350] justify-start pl-0">
+                  <svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 21v-7.5a.75.75 0 0 1 .75-.75h3a.75.75 0 0 1 .75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349M3.75 21V9.349m0 0a3.001 3.001 0 0 0 3.75-.615A2.993 2.993 0 0 0 9.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 0 0 2.25 1.016c.896 0 1.7-.393 2.25-1.015a3.001 3.001 0 0 0 3.75.614m-16.5 0a3.004 3.004 0 0 1-.621-4.72l1.189-1.19A1.5 1.5 0 0 1 5.378 3h13.243a1.5 1.5 0 0 1 1.06.44l1.19 1.189a3 3 0 0 1-.621 4.72M6.75 18h3.75a.75.75 0 0 0 .75-.75V13.5a.75.75 0 0 0-.75-.75H6.75a.75.75 0 0 0-.75.75v3.75c0 .414.336.75.75.75Z" />
+                  </svg>Alarmas comerciales
+                </button>
+              </li>
+              <li class="w-full flex-1">
+                <button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-lg lg:text-xl font-[350] justify-start pl-0">
+                  <svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z" />
+                  </svg>Alarmas comunitarias
+                </button>
+              </li>
+            </ul>
+            <a class="card-actions group flex-nowrap cursor-pointer justify-start items-center border-b border-black border-solid text-base lg:text-lg mt-4 font-[350]">
+              <svg class="w-5 absolute [clip-path:_inset(0_100%_0_0)] group-hover:[clip-path:_inset(0_0_0_0)] transition-all" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+              </svg><span class="group-hover:translate-x-6 transition-all">Protege tu espacio con nuestras alarmas</span>
+            </a>
+          </div>
+        </div>
+        <div class="card bg-inherit responsive-card-width rounded-none">
+          <figure>
+            <img class="object-cover aspect-[3/2] saturate-150 w-full"
+              src="assets\ACCESS-HEADER-Biometrics.png"
+              alt="Control" />
+          </figure>
+          <div class="card-body block mt-9 p-0">
+            <h2 class="card-title text-3xl lg:text-4xl lg:mb-4 font-normal">Control de Acceso</h2>
+            <p class="text-lg lg:text-xl text-pretty font-[330]">Tecnología biométrica de huellas dactilares, reconocimiento facial y sistemas automatizados.</p>
+            <ul class="flex flex-col w-full mt-4">
+              <li class="w-full flex-1"><button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-lg lg:text-xl font-[350] justify-start pl-0"><svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7.864 4.243A7.5 7.5 0 0 1 19.5 10.5c0 2.92-.556 5.709-1.568 8.268M5.742 6.364A7.465 7.465 0 0 0 4.5 10.5a7.464 7.464 0 0 1-1.15 3.993m1.989 3.559A11.209 11.209 0 0 0 8.25 10.5a3.75 3.75 0 1 1 7.5 0c0 .527-.021 1.049-.064 1.565M12 10.5a14.94 14.94 0 0 1-3.6 9.75m6.633-4.596a18.666 18.666 0 0 1-2.485 5.33" />
+              </svg>                  
+              Acceso biométrico</button></li>
+              <li class="w-full flex-1"><button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-lg lg:text-xl font-[350] justify-start pl-0"><svg class="w-5" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256"><path fill="currentColor" d="M240 186h-10V56.28l11.26-2.41a6 6 0 1 0-2.52-11.74l-224 48a6 6 0 0 0 2.52 11.74L26 100v86H16a6 6 0 0 0 0 12h224a6 6 0 0 0 0-12M38 97.42l180-38.57V186h-28v-58a6 6 0 0 0-6-6H72a6 6 0 0 0-6 6v58H38ZM178 154H78v-20h100ZM78 166h100v20H78Z"/></svg>
+              Portones</button></li>
+              <li class="w-full flex-1"><button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-lg lg:text-xl font-[350] justify-start pl-0"><svg class="w-5" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 512 512"><circle cx="256" cy="448" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><circle cx="256" cy="320" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><path fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32" d="M288 192a32 32 0 1 1-32-32a32 32 0 0 1 32 32Z"/><circle cx="256" cy="64" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><circle cx="384" cy="320" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><circle cx="384" cy="192" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><circle cx="384" cy="64" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><circle cx="128" cy="320" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><circle cx="128" cy="192" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/><circle cx="128" cy="64" r="32" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="32"/></svg>
+              Teclado numérico</button></li>
+            </ul>
+            <a class="card-actions group cursor-pointer flex-nowrap justify-start items-center border-b border-black border-solid text-base lg:text-lg mt-4 font-[350]">
+              <svg class="w-5 absolute [clip-path:_inset(0_100%_0_0)] group-hover:[clip-path:_inset(0_0_0_0)] transition-all" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+              </svg><span class="group-hover:translate-x-6 transition-all">Automatiza y asegura el acceso a tu propiedad</span>
+            </a>
+          </div>
+        </div>
+        <div class="card bg-inherit responsive-card-width rounded-none">
+          <figure>
+            <img 
+              class="object-cover aspect-[3/2] saturate-150 w-full"
+              src="assets\electricfence.avif"
+              alt="Perímetro" />
+          </figure>
+          <div class="card-body block mt-9 p-0">
+            <h2 class="card-title text-3xl lg:text-4xl lg:mb-4 font-normal">Perímetro</h2>
+            <p class="text-lg lg:text-xl text-pretty font-[330]">Protege el exterior de tu propiedad con tecnología diseñada para detectar y disuadir cualquier amenaza.</p>
+            <ul class="flex flex-col w-full mt-4">
+              <li class="w-full flex-1"><button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-lg lg:text-xl font-[350] justify-start pl-0"><svg class="w-5" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M9 9v2H7V9H5v2H3V9H1v12h2v-2h2v2h2v-2h2v2h2v-2h2v2h2v-2h2v2h2v-2h2v2h2V9h-2v2h-2V9h-2v2h-2V9h-2v2h-2V9zm-6 4h2v4H3zm4 0h2v4H7zm4 0h2v4h-2zm4 0h2v4h-2zm4 0h2v4h-2zM7 4h4V2l6 3h-4v2z"/></svg>
+              Cercos eléctricos</button></li>
+              <li class="w-full flex-1"><button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-lg lg:text-xl font-[350] justify-start pl-0"><svg class="w-5" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M2 22v-6h2v4h4v2zM2 8V2h6v2H4v4zm9 10.9q-2.3-.35-3.925-1.975T5.1 13h2q.3 1.475 1.363 2.537T11 16.9zM5.1 11q.35-2.3 1.975-3.937T11 5.1v2q-1.475.3-2.537 1.363T7.1 11zm6.9 3q-.825 0-1.412-.587T10 12q0-.85.588-1.425T12 10q.85 0 1.425.575T14 12q0 .825-.575 1.413T12 14m1 4.9v-2q1.475-.3 2.538-1.362T16.9 13h2q-.325 2.3-1.962 3.925T13 18.9m3.9-7.9q-.3-1.475-1.362-2.537T13 7.1v-2q2.3.35 3.938 1.975T18.9 11zM16 22v-2h4v-4h2v6zm4-14V4h-4V2h6v6z"/></svg>
+              Sensores perimetrales</button></li>
+              <li class="w-full flex-1"><button class="btn btn-ghost hover:bg-inherit min-h-0 cursor-default h-auto w-full text-lg lg:text-xl font-[350] justify-start pl-0"><svg class="w-5" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1024 1024"><path fill="currentColor" d="M193 796c0 17.7 14.3 32 32 32h574c17.7 0 32-14.3 32-32V563c0-176.2-142.8-319-319-319S193 386.8 193 563zm72-233c0-136.4 110.6-247 247-247s247 110.6 247 247v193H404V585c0-5.5-4.5-10-10-10h-44c-5.5 0-10 4.5-10 10v171h-75zm-48.1-252.5l39.6-39.6c3.1-3.1 3.1-8.2 0-11.3l-67.9-67.9a8.03 8.03 0 0 0-11.3 0l-39.6 39.6a8.03 8.03 0 0 0 0 11.3l67.9 67.9c3.1 3.1 8.1 3.1 11.3 0m669.6-79.2l-39.6-39.6a8.03 8.03 0 0 0-11.3 0l-67.9 67.9a8.03 8.03 0 0 0 0 11.3l39.6 39.6c3.1 3.1 8.2 3.1 11.3 0l67.9-67.9c3.1-3.2 3.1-8.2 0-11.3M832 892H192c-17.7 0-32 14.3-32 32v24c0 4.4 3.6 8 8 8h688c4.4 0 8-3.6 8-8v-24c0-17.7-14.3-32-32-32M484 180h56c4.4 0 8-3.6 8-8V76c0-4.4-3.6-8-8-8h-56c-4.4 0-8 3.6-8 8v96c0 4.4 3.6 8 8 8"/></svg>
+              Sistemas de pánico</button></li>
+            </ul>
+            <a class="card-actions group cursor-pointer flex-nowrap justify-start items-center border-b border-black border-solid text-base lg:text-lg mt-4 font-[350]">
+              <svg class="w-5 absolute [clip-path:_inset(0_100%_0_0)] group-hover:[clip-path:_inset(0_0_0_0)] transition-all" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+              </svg><span class="group-hover:translate-x-6 transition-all">Fortalece tu perímetro con nuestras soluciones</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="cctv" class="scroll-mt-20 py-20 lg:py-32" >
+      <!-- <video autoplay muted loop class="absolute min-h-[calc(100vh-80px)] min-w-full object-cover -z-10">
+        <source src="assets\Dark Background Web.mp4" type="video/mp4" >
+      </video> -->
+      <div class="responsive-width mx-auto">
+        <div class="w-full md:w-3/5 mb-12 lg:mb-20">
+          <h3 class="text-4xl md:text-5xl lg:text-6xl font-normal w-full mb-4 mb:pb-6 tracking-tight">CCTV</h3>
+          <p class="text-xl lg:text-2xl text-pretty font-[340] tracking-normal">Ofrecemos sistemas avanzados de videovigilancia (CCTV) para garantizar la seguridad en diferentes entornos.</p>
+        </div>
+        <div class="flex flex-wrap justify-between items-center gap-y-40 responsive-width mx-auto">
+          <div class="responsive-image-width">
+            <img
+                class="object-cover aspect-[5/4] saturate-[1.1]"
+                src="assets\solucionpersonalizada2-transformed.png"
+                alt="CamarasInstaladas" />
+          </div>
+          <div class="responsive-text-width">
+            <h2 class="card-title text-3xl lg:text-4xl lg:mb-4 font-normal">Soluciones adaptadas a cada espacio</h2>
+            <p class="text-lg lg:text-xl text-pretty font-[330]">Contamos con un amplia experiencia implementando sistemas CCTV en diversos entornos como locales comerciales, parqueaderos y residencias, brindando una cobertura eficiente y confiable.</p>
+          </div>
+          <div class="responsive-text-width">
+            <h2 class="card-title text-3xl lg:text-4xl lg:mb-4 font-normal">Variedad en equipos de última tecnología</h2>
+            <p class="text-lg lg:text-xl text-pretty font-[330]">Instalamos cámaras para interiores y exteriores, garantizando un monitoreo eficiente en lugares como almacenes, parqueaderos, locales comerciales y hogares. </p>
+          </div>
+          <div class="hidden md:grid grid-cols-1 md:grid-cols-2 gap-4 w-full md:responsive-image-width">
+            <figure>
+              <img
+                class="object-cover aspect-square saturate-150 object-[0_25%]"
+                src="assets\outdoorcamera.jpg"
+                alt="CamarasInstaladas" />
+            </figure>
+            <figure>
+              <img
+                class="object-cover aspect-square saturate-150 object-[0_60%]"
+                src="assets\camaracielo-transformed.jpeg"
+                alt="CamarasInstaladas" />
+            </figure>
+            <figure>
+              <img
+                class="object-cover aspect-square"
+                src="assets\setupconexiones.jpg"
+                alt="CamarasInstaladas" />
+            </figure>
+            <figure>
+              <img
+                class="object-cover aspect-square object-[0_55%] saturate-[1.1] hue-rotate-15"
+                src="assets\displaynvr-srEygV_AJ-transformed.jpeg"
+                alt="CamarasInstaladas" />
+            </figure>
+          </div>
+            <!-- <figure class="w-1/2">
+              <img
+                class="object-cover aspect-square"
+                src="assets\BeFunky-collage.jpg"
+                alt="CamarasInstaladas" />
+            </figure> -->
+            <div class="mt-9 p-0">
+              <h2 class="card-title text-3xl lg:text-4xl lg:mb-4 font-normal">Seguridad personalizada para tu espacio</h2>
+              <p class="text-lg lg:text-xl text-pretty font-[330]">Diseñados para detectar cualquier intrusión de manera rápida y efectiva.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="climatizacion" class="min-h-[calc(100vh-80px)] flex flex-col justify-center mx-5 scroll-mt-20" >
+      <h3 class="text-4xl font-bold w-full text-center pb-8">Seguridad Electrónica</h3>
+      
+    </section>
+    <footer id="contacto" class="footer bg-neutral text-neutral-content p-10">
+      <aside>
+        <svg
+          width="50"
+          height="50"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          class="fill-current">
+          <path
+            d="M22.672 15.226l-2.432.811.841 2.515c.33 1.019-.209 2.127-1.23 2.456-1.15.325-2.148-.321-2.463-1.226l-.84-2.518-5.013 1.677.84 2.517c.391 1.203-.434 2.542-1.831 2.542-.88 0-1.601-.564-1.86-1.314l-.842-2.516-2.431.809c-1.135.328-2.145-.317-2.463-1.229-.329-1.018.211-2.127 1.231-2.456l2.432-.809-1.621-4.823-2.432.808c-1.355.384-2.558-.59-2.558-1.839 0-.817.509-1.582 1.327-1.846l2.433-.809-.842-2.515c-.33-1.02.211-2.129 1.232-2.458 1.02-.329 2.13.209 2.461 1.229l.842 2.515 5.011-1.677-.839-2.517c-.403-1.238.484-2.553 1.843-2.553.819 0 1.585.509 1.85 1.326l.841 2.517 2.431-.81c1.02-.33 2.131.211 2.461 1.229.332 1.018-.21 2.126-1.23 2.456l-2.433.809 1.622 4.823 2.433-.809c1.242-.401 2.557.484 2.557 1.838 0 .819-.51 1.583-1.328 1.847m-8.992-6.428l-5.01 1.675 1.619 4.828 5.011-1.674-1.62-4.829z"></path>
+        </svg>
+        <p>
+          ACME Industries Ltd.
+          <br />
+          Providing reliable tech since 1992
+        </p>
+      </aside>
+      <nav>
+        <h6 class="footer-title">Social</h6>
+        <div class="grid grid-flow-col gap-4">
+          <a>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              class="fill-current">
+              <path
+                d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path>
+            </svg>
+          </a>
+          <a>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              class="fill-current">
+              <path
+                d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"></path>
+            </svg>
+          </a>
+          <a>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              class="fill-current">
+              <path
+                d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path>
+            </svg>
+          </a>
+        </div>
+      </nav>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

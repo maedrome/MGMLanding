@@ -1,0 +1,39 @@
+swiper-container::part(bullet-active) {
+    background-color: #000
+}
+
+swiper-slide{
+    filter: grayscale(100%);
+    transition: filter 0.4s ease-in-out
+}
+
+.swiper-slide-active{
+    filter: grayscale(0)
+}
+
+.whatsapp-button{
+    animation-name: pulse;
+	animation-duration: 1.5s;
+	animation-timing-function: ease-out;
+	animation-iteration-count: infinite;
+}
+
+@keyframes pulse {
+	0% {
+		box-shadow: 0 0 0 0 rgba(32, 196, 203, 0.5);
+	}
+	80% {
+		box-shadow: 0 0 0 14px rgba(32, 196, 203, 0); /* Fades out */
+	}
+}
+
+/* swiper-container::part(pagination) {
+    position:relative;
+    margin-top:3vh;
+} */
+
+/* swiper-container::part(pagination) {
+    text-align: right;
+    top:-10vh;
+    bottom:0;
+} */
