@@ -2,12 +2,12 @@ swiper-container::part(bullet-active) {
     background-color: #000
 }
 
-swiper-slide{
+swiper-slide:not(.swiper-container-2 swiper-slide){
     filter: grayscale(100%);
     transition: filter 0.4s ease-in-out
 }
 
-.swiper-slide-active{
+.swiper-slide-active:not(.swiper-container-2 .swiper-slide-active){
     filter: grayscale(0)
 }
 
@@ -17,6 +17,12 @@ swiper-slide{
 	animation-timing-function: ease-out;
 	animation-iteration-count: infinite;
 }
+
+.hero-image{
+    mask-image:linear-gradient(129deg, black 87%, transparent 89%), radial-gradient(circle at 83.3% 79.9%, black 11.1%, transparent 15%)
+}
+
+
 
 @keyframes pulse {
 	0% {
