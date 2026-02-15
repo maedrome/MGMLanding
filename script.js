@@ -221,9 +221,9 @@ const switchContainer = (newIndex) => {
 // ─── Contact Dialog ─────────────────────────────────────────────────────────
 
 // ── EmailJS config ── Fill in your own IDs before deploying ──
-const EMAILJS_PUBLIC_KEY  = 'TU_PUBLIC_KEY';   // Settings ▸ Account ▸ Public Key
-const EMAILJS_SERVICE_ID  = 'TU_SERVICE_ID';   // Email ▸ Email Templates ▸ Service ID
-const EMAILJS_TEMPLATE_ID = 'TU_TEMPLATE_ID';  // Email ▸ Email Templates ▸ Template ID
+const EMAILJS_PUBLIC_KEY  = 'KbHEt0mTWU-1X45N_';   // Settings ▸ Account ▸ Public Key
+const EMAILJS_SERVICE_ID  = 'service_0dwzail';   // Email ▸ Email Templates ▸ Service ID
+const EMAILJS_TEMPLATE_ID = 'template_0je41tz';  // Email ▸ Email Templates ▸ Template ID
 // ─────────────────────────────────────────────────────────────────────────────
 
 // Initialize EmailJS once the SDK is ready
