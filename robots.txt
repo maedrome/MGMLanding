@@ -1,0 +1,8 @@
+# Cloudflare antepone su bloque de content signals a este archivo, con grupos
+# propios para los crawlers de entrenamiento de IA. Esos grupos son más
+# específicos, así que el "*" de acá no los pisa.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.mmsolutionsg.com/sitemap.xml
